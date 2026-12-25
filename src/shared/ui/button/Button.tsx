@@ -9,7 +9,11 @@ export const Button = (props: ButtonProps) => {
   const { className, children, ...rest } = props;
 
   return (
-    <button className={`${styles.button} ${className ?? ""}`} {...rest}>
+    <button
+      className={`${styles.button} ${className ?? ""}`}
+      type="button"
+      {...rest}
+    >
       {children}
     </button>
   );

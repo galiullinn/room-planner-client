@@ -1,7 +1,9 @@
 html,
 body {
+  height: 100%;
+  overflow: hidden;
   scrollbar-width: none;
-  --ms-overflow-style: none;
+  -ms-overflow-style: none;
 }
 
 html::-webkit-scrollbar,
@@ -37,4 +39,17 @@ a {
 h1, h2, h3, h4 {
   font: var(--font-l);
   font-weight: 500;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.content {
+  flex: 1;
+  min-height: 0;
 }

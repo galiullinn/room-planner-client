@@ -1,0 +1,7 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  background-color: var(--element-color);
+  border-radius: var(--border-radius);
+}

@@ -2,8 +2,10 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-items: center;
+  flex-shrink: 0;
   height: var(--header-height);
   padding-inline: 20px;
+  background-color: var(--element-color);
 }
 
 .logo {

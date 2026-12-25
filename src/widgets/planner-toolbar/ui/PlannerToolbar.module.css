@@ -1,0 +1,9 @@
+.toolbar {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  column-gap: 10px;
+  padding: var(--element-gap);
+  border-radius: var(--border-radius);
+  background-color: var(--element-color);
+}
