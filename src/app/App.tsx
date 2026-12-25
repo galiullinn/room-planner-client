@@ -1,7 +1,11 @@
+import { Header } from "@/widgets/header";
+import { AppRouter } from "./router";
+
 export const App = () => {
   return (
     <div>
-      <h1>Room Planner</h1>
+      <Header />
+      <AppRouter />
     </div>
   );
 };
