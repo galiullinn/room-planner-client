@@ -1,0 +1,40 @@
+html,
+body {
+  scrollbar-width: none;
+  --ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+html.no-transition *,
+html.no-transition *::before,
+html.no-transition *::after {
+  transition: none !important;
+}
+
+body {
+  font: var(--font-m);
+  color: var(--font-color);
+  background-color: var(--background-color);
+}
+
+a,
+button,
+input,
+textarea,
+svg * {
+  transition-duration: var(--transition-duration);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3, h4 {
+  font: var(--font-l);
+  font-weight: 500;
+}
