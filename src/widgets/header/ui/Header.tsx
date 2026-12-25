@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { ThemeSwitcher } from "@/features/theme-switcher";
 import { ROUTES } from "@/shared/config/routes.config";
 import LogoIcon from "@/shared/assets/icons/logo.svg?react";
 import styles from "./Header.module.css";
@@ -22,7 +23,7 @@ export const Header = (props: HeaderProps) => {
         <Link to={ROUTES.PLANNER}>Planner</Link>
       </nav>
       <div className={styles.actions}>
-
+        <ThemeSwitcher />
       </div>
     </div>
   );
